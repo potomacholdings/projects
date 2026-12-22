@@ -14,7 +14,9 @@ function home() {
   if (!first) { el("main").innerHTML = "<p>No projects yet.</p>"; return; }
   el("main").innerHTML = `<section class="lead"${accent(first)}>
       <div><h2>${esc(first.name)}</h2><p class="meta">${meta(first)}</p>
-        <p class="summary">${esc(first.summary)}</p><a class="btn" href="${page(first)}">See ${esc(first.name)}</a></div>
+        <p class="summary">${esc(first.summary)}</p><div class="actions">${safeUrl(first.url)
+          ? `<a class="btn" href="${safeUrl(first.url)}">Open ${esc(first.name)}</a><a href="${page(first)}">About ${esc(first.name)}</a>`
+          : `<a class="btn" href="${page(first)}">See ${esc(first.name)}</a>`}</div></div>
       ${first.images?.[0] ? `<a class="pic" href="${page(first)}">${shot(first.images[0], first)}</a>` : ""}
     </section>` + rest.map(p => `<a class="row" href="${page(p)}">
       ${p.images?.[0] ? shot(p.images[0], p) : "<span></span>"}

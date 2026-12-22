@@ -17,10 +17,10 @@ const PROJECTS = [
     id: "act34",               // used in the page address: project.html?p=act34
     name: "Act34",
     year: "2026",
-    status: "In development",  // e.g. "Live", "In development", "Archived"
+    status: "Live",            // e.g. "Live", "In development", "Archived"
     accent: "#1f6b52",
     summary: "A faster way to search and read SEC filings, with links that open on the exact passage or table.",
-    url: "",                   // paste the public address here once it's live
+    url: "https://act34.onrender.com", // the public address
     code: "",                  // optional link to the source code
     images: [
       { src: "images/act34-search.jpg", caption: "Searching the text of every Apple filing for “tariffs”." },
@@ -35,9 +35,8 @@ const PROJECTS = [
       "Links to a passage, a search hit or a table",
       "Excel export for any table",
       "The same table merged across past filings",
-      "Email alerts for new filings and keywords",
     ],
     builtWith: "Node.js and plain JavaScript, using public data from SEC EDGAR",
-    note: "Act34 is independent and not affiliated with the SEC. It does not provide investment advice.",
+    note: "Act34 is independent and not affiliated with the SEC. It does not provide investment advice. If it hasn't been used for a while, it can take about a minute to load.",
   },
 ];
